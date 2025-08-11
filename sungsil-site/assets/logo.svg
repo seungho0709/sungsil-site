@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="48" viewBox="0 0 600 160" role="img" aria-label="성실환경 로고">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="160" rx="20" fill="url(#g)"/>
+  <g transform="translate(20,30)" fill="#ffffff">
+    <circle cx="50" cy="50" r="28" fill="#fff" opacity="0.2"/>
+    <path d="M60 20c0 16-14 30-30 30S0 36 0 20 14-10 30-10s30 14 30 30z" transform="translate(30,20)" fill="#ffffff" opacity="0.85"/>
+  </g>
+  <text x="130" y="102" font-size="64" font-family="Arial, 'Noto Sans KR', sans-serif" fill="#ffffff">성실환경</text>
+</svg>
